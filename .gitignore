@@ -1,0 +1,17 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+
+# Python cache (for optional SQLite preview)
+__pycache__/
+*.py[cod]
+
+# Logs & local environment
+*.log
+.env
+.env.*
